@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maintenance": true,
+  "maintenance": false,
   "minVersion": 15,
   "maxVersion": 999,
   "features": {
@@ -14,7 +14,7 @@
   "currentEvent": "rakshabandhan2026",
   "events": {
     "rakshabandhan2026": {
-      "enabled": true,
+      "enabled": false,
       "type": "festival",
       "priority": 110,
       "start": "2026-08-01T00:00:00",
@@ -94,7 +94,7 @@
       }
     },
     "diwali2026": {
-      "enabled": true,
+      "enabled": false,
       "type": "festival",
       "priority": 100,
       "start": "2026-07-01T12:00:00",
