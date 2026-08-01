@@ -24,7 +24,7 @@
         "themeData": {
           "id": "rakshabandhan",
           "name": "Raksha Bandhan",
-          "icon": "🧵",
+          "icon": "🏵",
           "unlockType": "event",
           "unlockValue": 0,
           "unlockHint": "Event Exclusive",
@@ -39,11 +39,36 @@
           "accentColor": "#ef4444",
           "accentGradient": "linear-gradient(135deg, #ef4444 0%, #b91c1c 100%)",
           "accentShadow": "0 4px 14px rgba(239, 68, 68, 0.5)",
-          "arrowColors": ["#fbbf24", "#f87171", "#34d399", "#c084fc", "#60a5fa", "#f472b6"],
+          "arrowColors": [
+            "#fbbf24",
+            "#f87171",
+            "#34d399",
+            "#c084fc",
+            "#60a5fa",
+            "#f472b6"
+          ],
           "sounds": {
-            "click": { "type": "sine", "startFreq": 600, "endFreq": 400, "duration": 0.05, "gain": 0.1 },
-            "move": { "type": "triangle", "startFreq": 400, "endFreq": 900, "duration": 0.15, "gain": 0.12 },
-            "die": { "type": "sawtooth", "startFreq": 300, "endFreq": 50, "duration": 0.3, "gain": 0.15 }
+            "click": {
+              "type": "sine",
+              "startFreq": 600,
+              "endFreq": 400,
+              "duration": 0.05,
+              "gain": 0.1
+            },
+            "move": {
+              "type": "triangle",
+              "startFreq": 400,
+              "endFreq": 900,
+              "duration": 0.15,
+              "gain": 0.12
+            },
+            "die": {
+              "type": "sawtooth",
+              "startFreq": 300,
+              "endFreq": 50,
+              "duration": 0.3,
+              "gain": 0.15
+            }
           }
         },
         "levelPack": "rakshabandhan",
@@ -59,16 +84,31 @@
         },
         "collectible": {
           "enabled": true,
-          "icon": "🧵",
+          "icon": "🏵",
           "maxPerLevel": 3
         }
       },
       "grandRewards": [
-        { "icon": "🪔", "amount": "x100" },
-        { "icon": "🪙", "amount": "x200" },
-        { "icon": "🎁", "amount": "x1" },
-        { "icon": "❤️∞", "amount": "30m" },
-        { "icon": "💡", "amount": "x2" }
+        {
+          "icon": "🪔",
+          "amount": "x100"
+        },
+        {
+          "icon": "🪙",
+          "amount": "x200"
+        },
+        {
+          "icon": "🎁",
+          "amount": "x1"
+        },
+        {
+          "icon": "❤️∞",
+          "amount": "30m"
+        },
+        {
+          "icon": "💡",
+          "amount": "x2"
+        }
       ],
       "economy": {
         "coinMultiplier": 3,
@@ -76,7 +116,7 @@
         "dailyRewardBonus": 1000
       },
       "banner": {
-        "title": "🧵 Raksha Bandhan Event",
+        "title": "🏵 Raksha Bandhan Event",
         "subtitle": "Celebrate sibling bonds!",
         "button": "Play Event",
         "bgImage": "radial-gradient(circle at center, rgba(239,68,68,0.2) 0%, transparent 70%), linear-gradient(135deg, rgba(92,11,17,0.95), rgba(26,2,4,0.95))",
@@ -91,10 +131,87 @@
       "shop": {
         "specialOffer": true,
         "offerId": "rakhi_pack"
+      },
+      "motivationMessages": {
+        "20": [
+          "The celebration begins! 🎉",
+          "Your Rakhi journey has started!",
+          "A beautiful bond begins.",
+          "One step closer to the celebration!",
+          "Keep spreading happiness!",
+          "A festive start!"
+        ],
+        "40": [
+          "The bond grows stronger! ❤️",
+          "Great progress, keep celebrating!",
+          "The Rakhi is coming together!",
+          "You're making wonderful progress!",
+          "Every move strengthens the bond!",
+          "The festival spirit is with you!"
+        ],
+        "60": [
+          "Love and blessings surround you! 🌸",
+          "You're halfway to the celebration!",
+          "Keep the festive spirit alive!",
+          "You're creating something special!",
+          "The Rakhi shines brighter!",
+          "Amazing progress!"
+        ],
+        "80": [
+          "Almost ready to celebrate! 🎀",
+          "Just a few more moves!",
+          "The Rakhi awaits you!",
+          "The celebration is near!",
+          "One final effort!",
+          "You're almost there!"
+        ],
+        "rare": [
+          "A sibling's bond is priceless! ❤️",
+          "Celebrate every move!",
+          "Festival vibes unlocked! ✨",
+          "Happiness grows with every puzzle!",
+          "A beautiful journey continues!",
+          "You're making this celebration special!",
+          "A perfect festive move!",
+          "Joy is just ahead!",
+          "The Rakhi is waiting for you!",
+          "Keep the celebration alive!",
+          "A thoughtful move!",
+          "Your puzzle skills shine today!",
+          "The festival smiles upon you!",
+          "Wonderful progress!",
+          "You're celebrating in style!"
+        ],
+        "flawless": [
+          "A Perfect Bond! ❤️",
+          "Beautifully Done!",
+          "Festival Master!",
+          "Pure Perfection!",
+          "A Golden Performance!",
+          "Truly Outstanding!"
+        ],
+        "win": [
+          "Rakhi Collected! 🎀",
+          "A New Memory Unlocked!",
+          "Happy Raksha Bandhan! ❤️",
+          "Celebration Complete!",
+          "Festival Reward Earned!",
+          "The Bond Grows Stronger!"
+        ],
+        "retry": [
+          "Every bond grows stronger with time.",
+          "Try again—the celebration awaits!",
+          "Every attempt brings you closer!",
+          "The Rakhi is waiting for you!",
+          "Don't give up, keep celebrating!",
+          "One more try!",
+          "You'll unlock it soon!",
+          "A joyful reward is just ahead!"
+        ]
       }
     },
     "diwali2026": {
-      "enabled": false,
+      "enabled": true,
       "type": "festival",
       "priority": 100,
       "start": "2026-07-01T12:00:00",
