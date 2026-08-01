@@ -14,7 +14,7 @@
   "currentEvent": "rakshabandhan2026",
   "events": {
     "rakshabandhan2026": {
-      "enabled": false,
+      "enabled": true,
       "type": "festival",
       "priority": 110,
       "start": "2026-08-01T00:00:00",
