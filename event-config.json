@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maintenance": false,
+  "maintenance": true,
   "minVersion": 15,
   "maxVersion": 999,
   "features": {
