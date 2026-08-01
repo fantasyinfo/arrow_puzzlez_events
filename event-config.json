@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "maintenance": false,
+  "minVersion": 15,
+  "maxVersion": 999,
+  "features": {
+    "dailyChallenge": true,
+    "weeklyChallenge": true,
+    "leaderboard": true,
+    "events": true,
+    "shop": true,
+    "notifications": true
+  },
+  "currentEvent": "rakshabandhan2026",
+  "events": {
+    "rakshabandhan2026": {
+      "enabled": true,
+      "type": "festival",
+      "priority": 110,
+      "start": "2026-08-01T00:00:00",
+      "end": "2026-08-30T23:59:59",
+      "assets": {
+        "theme": "rakshabandhan",
+        "themeData": {
+          "id": "rakshabandhan",
+          "name": "Raksha Bandhan",
+          "icon": "🧵",
+          "unlockType": "event",
+          "unlockValue": 0,
+          "unlockHint": "Event Exclusive",
+          "appBg": "repeating-linear-gradient(45deg, rgba(251,191,36,0.03) 0px, rgba(251,191,36,0.03) 2px, transparent 2px, transparent 12px), repeating-linear-gradient(-45deg, rgba(239,68,68,0.03) 0px, rgba(239,68,68,0.03) 2px, transparent 2px, transparent 12px), radial-gradient(circle at top center, #5c0b11 0%, #1a0204 100%)",
+          "boardBg": "linear-gradient(rgba(26, 2, 4, 0.85), rgba(26, 2, 4, 0.85)), url('./events/rakshabandhan2026/bg.png') center / cover no-repeat",
+          "boardBorder": "rgba(251, 191, 36, 0.9)",
+          "boardGlow": "0 0 40px rgba(251, 191, 36, 0.5), inset 0 0 15px rgba(251, 191, 36, 0.2)",
+          "dotColor": "rgba(251, 191, 36, 0.25)",
+          "badgeBg": "rgba(220, 38, 38, 0.4)",
+          "badgeBorder": "rgba(251, 191, 36, 0.6)",
+          "badgeText": "#fef3c7",
+          "accentColor": "#ef4444",
+          "accentGradient": "linear-gradient(135deg, #ef4444 0%, #b91c1c 100%)",
+          "accentShadow": "0 4px 14px rgba(239, 68, 68, 0.5)",
+          "arrowColors": ["#fbbf24", "#f87171", "#34d399", "#c084fc", "#60a5fa", "#f472b6"],
+          "sounds": {
+            "click": { "type": "sine", "startFreq": 600, "endFreq": 400, "duration": 0.05, "gain": 0.1 },
+            "move": { "type": "triangle", "startFreq": 400, "endFreq": 900, "duration": 0.15, "gain": 0.12 },
+            "die": { "type": "sawtooth", "startFreq": 300, "endFreq": 50, "duration": 0.3, "gain": 0.15 }
+          }
+        },
+        "levelPack": "rakshabandhan",
+        "musicUrl": "",
+        "arrowSoundUrl": "",
+        "winMusicUrl": "",
+        "winTitle": "Happy Raksha Bandhan!",
+        "particleType": "flower_petals",
+        "cssVars": {
+          "--bg-dark": "#2a0845",
+          "--grid-line": "rgba(212, 175, 55, 0.2)",
+          "--cell-bg": "rgba(212, 175, 55, 0.05)"
+        },
+        "collectible": {
+          "enabled": true,
+          "icon": "🧵",
+          "maxPerLevel": 3
+        }
+      },
+      "grandRewards": [
+        { "icon": "🪔", "amount": "x100" },
+        { "icon": "🪙", "amount": "x200" },
+        { "icon": "🎁", "amount": "x1" },
+        { "icon": "❤️∞", "amount": "30m" },
+        { "icon": "💡", "amount": "x2" }
+      ],
+      "economy": {
+        "coinMultiplier": 3,
+        "eventCurrency": "rakhi",
+        "dailyRewardBonus": 1000
+      },
+      "banner": {
+        "title": "🧵 Raksha Bandhan Event",
+        "subtitle": "Celebrate sibling bonds!",
+        "button": "Play Event",
+        "bgImage": "radial-gradient(circle at center, rgba(239,68,68,0.2) 0%, transparent 70%), linear-gradient(135deg, rgba(92,11,17,0.95), rgba(26,2,4,0.95))",
+        "borderColor": "rgba(251, 191, 36, 0.9)"
+      },
+      "popup": {
+        "enabled": true,
+        "title": "Welcome to Raksha Bandhan!",
+        "description": "Complete all 10 custom Rakhi levels to earn special rewards!",
+        "image": "popup_rakhi"
+      },
+      "shop": {
+        "specialOffer": true,
+        "offerId": "rakhi_pack"
+      }
+    },
+    "diwali2026": {
+      "enabled": true,
+      "type": "festival",
+      "priority": 100,
+      "start": "2026-07-01T12:00:00",
+      "end": "2026-11-30T11:59:59",
+      "assets": {
+        "theme": "diwali",
+        "levelPack": "diwali",
+        "music": "diwali_bgm",
+        "particles": "fireworks",
+        "cssVars": {
+          "--bg-dark": "#1a0b02",
+          "--grid-line": "rgba(249, 115, 22, 0.15)",
+          "--cell-bg": "rgba(249, 115, 22, 0.05)"
+        },
+        "collectible": {
+          "enabled": true,
+          "icon": "🪔",
+          "maxPerLevel": 2
+        }
+      },
+      "economy": {
+        "coinMultiplier": 2,
+        "eventCurrency": "diya",
+        "dailyRewardBonus": 500
+      },
+      "banner": {
+        "title": "🪔 Diwali Festival",
+        "subtitle": "Play now and earn 2x Coins!",
+        "button": "Play Event"
+      },
+      "popup": {
+        "enabled": true,
+        "title": "Welcome to Diwali!",
+        "description": "Complete 20 Levels",
+        "image": "popup_diwali"
+      },
+      "shop": {
+        "specialOffer": true,
+        "offerId": "diwali_pack"
+      }
+    },
+    "christmas2026": {
+      "enabled": false,
+      "type": "festival",
+      "priority": 100,
+      "assets": {
+        "theme": "christmas",
+        "levelPack": "christmas"
+      }
+    },
+    "weekend_bonus": {
+      "enabled": false,
+      "type": "weekend",
+      "priority": 50,
+      "economy": {
+        "coinMultiplier": 2
+      }
+    }
+  }
+}
