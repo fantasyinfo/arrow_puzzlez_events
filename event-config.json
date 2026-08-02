@@ -11,20 +11,20 @@
     "shop": true,
     "notifications": true
   },
-  "currentEvent": "rakshabandhan2026",
+  "currentEvent": "shravan2026",
   "events": {
     "rakshabandhan2026": {
       "enabled": true,
       "type": "festival",
       "priority": 110,
-      "start": "2026-08-01T00:00:00",
+      "start": "2026-08-20T00:00:00",
       "end": "2026-08-30T23:59:59",
       "assets": {
         "theme": "rakshabandhan",
         "themeData": {
           "id": "rakshabandhan",
           "name": "Raksha Bandhan",
-          "icon": "🏵",
+          "icon": "\ud83c\udff5",
           "unlockType": "event",
           "unlockValue": 0,
           "unlockHint": "Event Exclusive",
@@ -84,29 +84,29 @@
         },
         "collectible": {
           "enabled": true,
-          "icon": "🏵",
+          "icon": "\ud83c\udff5",
           "maxPerLevel": 3
         }
       },
       "grandRewards": [
         {
-          "icon": "🪔",
+          "icon": "\ud83e\ude94",
           "amount": "x100"
         },
         {
-          "icon": "🪙",
+          "icon": "\ud83e\ude99",
           "amount": "x200"
         },
         {
-          "icon": "🎁",
+          "icon": "\ud83c\udf81",
           "amount": "x1"
         },
         {
-          "icon": "❤️∞",
+          "icon": "\u2764\ufe0f\u221e",
           "amount": "30m"
         },
         {
-          "icon": "💡",
+          "icon": "\ud83d\udca1",
           "amount": "x2"
         }
       ],
@@ -116,7 +116,7 @@
         "dailyRewardBonus": 1000
       },
       "banner": {
-        "title": "🏵 Raksha Bandhan Event",
+        "title": "\ud83c\udff5 Raksha Bandhan Event",
         "subtitle": "Celebrate sibling bonds!",
         "button": "Play Event",
         "bgImage": "radial-gradient(circle at center, rgba(239,68,68,0.2) 0%, transparent 70%), linear-gradient(135deg, rgba(92,11,17,0.95), rgba(26,2,4,0.95))",
@@ -134,79 +134,73 @@
       },
       "motivationMessages": {
         "20": [
-          "The celebration begins! 🎉",
-          "Your Rakhi journey has started!",
-          "A beautiful bond begins.",
-          "One step closer to the celebration!",
-          "Keep spreading happiness!",
-          "A festive start!"
+          "\ud83c\udf38 \u0930\u0915\u094d\u0937\u093e\u092c\u0902\u0927\u0928 \u0915\u0940 \u0939\u093e\u0930\u094d\u0926\u093f\u0915 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e\u090f\u0901!",
+          "\u2764\ufe0f \u092d\u093e\u0908-\u092c\u0939\u0928 \u0915\u093e \u092a\u094d\u092f\u093e\u0930 \u0938\u0926\u093e \u092c\u0928\u093e \u0930\u0939\u0947\u0964",
+          "\ud83d\ude4f \u0906\u092a\u0915\u0947 \u091c\u0940\u0935\u0928 \u092e\u0947\u0902 \u0938\u0941\u0916, \u0936\u093e\u0902\u0924\u093f \u0914\u0930 \u0938\u092e\u0943\u0926\u094d\u0927\u093f \u092c\u0928\u0940 \u0930\u0939\u0947\u0964",
+          "\ud83c\udf80 \u0930\u093f\u0936\u094d\u0924\u094b\u0902 \u0915\u0940 \u092e\u093f\u0920\u093e\u0938 \u0939\u092e\u0947\u0936\u093e \u092c\u0928\u0940 \u0930\u0939\u0947\u0964"
         ],
         "40": [
-          "The bond grows stronger! ❤️",
-          "Great progress, keep celebrating!",
-          "The Rakhi is coming together!",
-          "You're making wonderful progress!",
-          "Every move strengthens the bond!",
-          "The festival spirit is with you!"
+          "\ud83c\udf3c \u0938\u094d\u0928\u0947\u0939 \u0914\u0930 \u0935\u093f\u0936\u094d\u0935\u093e\u0938 \u0915\u093e \u092f\u0939 \u092c\u0902\u0927\u0928 \u0905\u092e\u0930 \u0930\u0939\u0947\u0964",
+          "\ud83d\udc9b \u092a\u094d\u092f\u093e\u0930, \u0935\u093f\u0936\u094d\u0935\u093e\u0938 \u0914\u0930 \u0938\u092e\u094d\u092e\u093e\u0928 \u0915\u093e \u092f\u0939 \u092c\u0902\u0927\u0928 \u0938\u0926\u0948\u0935 \u0905\u091f\u0942\u091f \u0930\u0939\u0947\u0964",
+          "\ud83c\udf3a \u092f\u0939 \u092a\u093e\u0935\u0928 \u092a\u0930\u094d\u0935 \u0906\u092a\u0915\u0947 \u091c\u0940\u0935\u0928 \u092e\u0947\u0902 \u0928\u0908 \u0916\u0941\u0936\u093f\u092f\u093e\u0901 \u0932\u093e\u090f\u0964",
+          "\u2728 \u0916\u0941\u0936\u093f\u092f\u094b\u0902 \u0938\u0947 \u092d\u0930\u093e \u0930\u0939\u0947 \u0906\u092a\u0915\u093e \u092a\u0930\u093f\u0935\u093e\u0930\u0964"
         ],
         "60": [
-          "Love and blessings surround you! 🌸",
-          "You're halfway to the celebration!",
-          "Keep the festive spirit alive!",
-          "You're creating something special!",
-          "The Rakhi shines brighter!",
-          "Amazing progress!"
+          "\ud83e\ude94 \u092a\u094d\u0930\u0947\u092e, \u0938\u0941\u0930\u0915\u094d\u0937\u093e \u0914\u0930 \u0935\u093f\u0936\u094d\u0935\u093e\u0938 \u0915\u093e \u092f\u0939 \u0930\u093f\u0936\u094d\u0924\u093e \u0939\u092e\u0947\u0936\u093e \u092c\u0928\u093e \u0930\u0939\u0947\u0964",
+          "\ud83d\udc90 \u0939\u0930 \u0926\u093f\u0928 \u0906\u092a\u0915\u0947 \u0930\u093f\u0936\u094d\u0924\u094b\u0902 \u092e\u0947\u0902 \u0928\u0908 \u092e\u093f\u0920\u093e\u0938 \u0918\u0941\u0932\u0924\u0940 \u0930\u0939\u0947\u0964",
+          "\ud83c\udf1f \u0906\u092a\u0915\u093e \u0939\u0930 \u0938\u092a\u0928\u093e \u0938\u093e\u0915\u093e\u0930 \u0939\u094b, \u092f\u0939\u0940 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e \u0939\u0948\u0964",
+          "\u2764\ufe0f \u092a\u094d\u0930\u0947\u092e \u0915\u0940 \u092f\u0939 \u0921\u094b\u0930 \u0939\u092e\u0947\u0936\u093e \u092e\u091c\u092c\u0942\u0924 \u092c\u0928\u0940 \u0930\u0939\u0947\u0964"
         ],
         "80": [
-          "Almost ready to celebrate! 🎀",
-          "Just a few more moves!",
-          "The Rakhi awaits you!",
-          "The celebration is near!",
-          "One final effort!",
-          "You're almost there!"
+          "\ud83c\udf89 \u0930\u0915\u094d\u0937\u093e\u092c\u0902\u0927\u0928 \u0915\u093e \u092f\u0939 \u0924\u094d\u092f\u094b\u0939\u093e\u0930 \u0906\u092a\u0915\u0947 \u0918\u0930 \u092e\u0947\u0902 \u0916\u0941\u0936\u093f\u092f\u093e\u0901 \u0932\u0947\u0915\u0930 \u0906\u090f\u0964",
+          "\ud83c\udf38 \u0939\u0930 \u092a\u0932 \u0930\u093f\u0936\u094d\u0924\u094b\u0902 \u0915\u0940 \u0916\u0941\u0936\u092c\u0942 \u0938\u0947 \u092e\u0939\u0915\u0924\u093e \u0930\u0939\u0947\u0964",
+          "\ud83d\ude4f \u0908\u0936\u094d\u0935\u0930 \u0906\u092a\u0915\u0947 \u092a\u0930\u093f\u0935\u093e\u0930 \u092a\u0930 \u0905\u092a\u0928\u0940 \u0915\u0943\u092a\u093e \u092c\u0928\u093e\u090f \u0930\u0916\u0947\u0902\u0964",
+          "\u2728 \u0939\u0930 \u0915\u0926\u092e \u092a\u0930 \u0938\u092b\u0932\u0924\u093e \u0914\u0930 \u0916\u0941\u0936\u093f\u092f\u093e\u0901 \u0906\u092a\u0915\u093e \u0938\u093e\u0925 \u0926\u0947\u0902\u0964"
         ],
         "rare": [
-          "A sibling's bond is priceless! ❤️",
-          "Celebrate every move!",
-          "Festival vibes unlocked! ✨",
-          "Happiness grows with every puzzle!",
-          "A beautiful journey continues!",
-          "You're making this celebration special!",
-          "A perfect festive move!",
-          "Joy is just ahead!",
-          "The Rakhi is waiting for you!",
-          "Keep the celebration alive!",
-          "A thoughtful move!",
-          "Your puzzle skills shine today!",
-          "The festival smiles upon you!",
-          "Wonderful progress!",
-          "You're celebrating in style!"
+          "\u092d\u093e\u0908-\u092c\u0939\u0928 \u0915\u093e \u0930\u093f\u0936\u094d\u0924\u093e \u0938\u092c\u0938\u0947 \u0905\u0928\u092e\u094b\u0932 \u0939\u0948\u0964 \u2764\ufe0f",
+          "\u0939\u0930 \u091a\u093e\u0932 \u0916\u0941\u0936\u093f\u092f\u093e\u0901 \u0932\u0947\u0915\u0930 \u0906\u090f!",
+          "\u0909\u0924\u094d\u0938\u0935 \u0915\u0940 \u0930\u094c\u0928\u0915 \u092c\u0922\u093c \u0930\u0939\u0940 \u0939\u0948! \u2728",
+          "\u0906\u092a \u0915\u092e\u093e\u0932 \u0916\u0947\u0932 \u0930\u0939\u0947 \u0939\u0948\u0902!",
+          "\u0930\u093e\u0916\u0940 \u0906\u092a\u0915\u093e \u0907\u0902\u0924\u091c\u093c\u093e\u0930 \u0915\u0930 \u0930\u0939\u0940 \u0939\u0948!",
+          "\u0935\u093e\u0939! \u0936\u093e\u0928\u0926\u093e\u0930 \u091a\u093e\u0932!",
+          "\u0916\u0941\u0936\u093f\u092f\u094b\u0902 \u0915\u093e \u0938\u092b\u0930 \u091c\u093e\u0930\u0940 \u0930\u0916\u0947\u0902!",
+          "\u0906\u092a\u0915\u093e \u0915\u094c\u0936\u0932 \u091a\u092e\u0915 \u0930\u0939\u093e \u0939\u0948!",
+          "\u0939\u0930 \u091a\u093e\u0932 \u092f\u093e\u0926\u0917\u093e\u0930 \u092c\u0928 \u0930\u0939\u0940 \u0939\u0948!",
+          "\u0909\u0924\u094d\u0938\u0935 \u0915\u093e \u0930\u0902\u0917 \u091a\u0922\u093c \u0930\u0939\u093e \u0939\u0948!",
+          "\u092c\u0939\u0941\u0924 \u0938\u094b\u091a-\u0938\u092e\u091d\u0915\u0930 \u0916\u0947\u0932\u093e!",
+          "\u0906\u092a \u0938\u0939\u0940 \u0926\u093f\u0936\u093e \u092e\u0947\u0902 \u0939\u0948\u0902!",
+          "\u0915\u092e\u093e\u0932 \u0915\u0940 \u0930\u0923\u0928\u0940\u0924\u093f!",
+          "\u0910\u0938\u0947 \u0939\u0940 \u0906\u0917\u0947 \u092c\u0922\u093c\u0924\u0947 \u0930\u0939\u0947\u0902!",
+          "\u0906\u091c \u0924\u094b \u0906\u092a \u091b\u093e \u0917\u090f!"
         ],
         "flawless": [
-          "A Perfect Bond! ❤️",
-          "Beautifully Done!",
-          "Festival Master!",
-          "Pure Perfection!",
-          "A Golden Performance!",
-          "Truly Outstanding!"
+          "\u092a\u0930\u092b\u0947\u0915\u094d\u091f! \u2764\ufe0f",
+          "\u0905\u0926\u094d\u092d\u0941\u0924 \u092a\u094d\u0930\u0926\u0930\u094d\u0936\u0928!",
+          "\u0909\u0924\u094d\u0938\u0935 \u0935\u093f\u091c\u0947\u0924\u093e! \ud83c\udfc6",
+          "\u0936\u093e\u0928\u0926\u093e\u0930 \u0916\u0947\u0932!",
+          "\u0938\u094d\u0935\u0930\u094d\u0923\u093f\u092e \u091c\u0940\u0924! \u2728",
+          "\u0932\u093e\u091c\u0935\u093e\u092c!"
         ],
         "win": [
-          "Rakhi Collected! 🎀",
-          "A New Memory Unlocked!",
-          "Happy Raksha Bandhan! ❤️",
-          "Celebration Complete!",
-          "Festival Reward Earned!",
-          "The Bond Grows Stronger!"
+          "\ud83c\udf38 \u0930\u0915\u094d\u0937\u093e\u092c\u0902\u0927\u0928 \u0915\u0940 \u0939\u093e\u0930\u094d\u0926\u093f\u0915 \u0936\u0941\u092d\u0915\u093e\u092e\u0928\u093e\u090f\u0901!",
+          "\u2764\ufe0f \u092d\u093e\u0908-\u092c\u0939\u0928 \u0915\u093e \u092a\u094d\u092f\u093e\u0930 \u0938\u0926\u093e \u092c\u0928\u093e \u0930\u0939\u0947\u0964",
+          "\ud83d\ude4f \u0906\u092a\u0915\u0947 \u092a\u0930\u093f\u0935\u093e\u0930 \u092e\u0947\u0902 \u0938\u0941\u0916 \u0914\u0930 \u0938\u092e\u0943\u0926\u094d\u0927\u093f \u092c\u0928\u0940 \u0930\u0939\u0947\u0964",
+          "\ud83c\udf80 \u0930\u093f\u0936\u094d\u0924\u094b\u0902 \u0915\u0940 \u092e\u093f\u0920\u093e\u0938 \u0939\u092e\u0947\u0936\u093e \u092c\u0928\u0940 \u0930\u0939\u0947\u0964",
+          "\u2728 \u0916\u0941\u0936\u093f\u092f\u094b\u0902 \u0938\u0947 \u092d\u0930\u093e \u0930\u0939\u0947 \u0906\u092a\u0915\u093e \u092a\u0930\u093f\u0935\u093e\u0930\u0964",
+          "\ud83c\udf3c \u0938\u094d\u0928\u0947\u0939 \u0914\u0930 \u0935\u093f\u0936\u094d\u0935\u093e\u0938 \u0915\u093e \u092f\u0939 \u092c\u0902\u0927\u0928 \u0905\u092e\u0930 \u0930\u0939\u0947\u0964",
+          "\ud83e\ude94 \u092a\u094d\u0930\u0947\u092e \u0914\u0930 \u0935\u093f\u0936\u094d\u0935\u093e\u0938 \u0915\u093e \u0926\u0940\u092a \u0938\u0926\u0948\u0935 \u091c\u0932\u0924\u093e \u0930\u0939\u0947\u0964",
+          "\ud83c\udf89 \u0906\u092a\u0915\u093e \u091c\u0940\u0935\u0928 \u0916\u0941\u0936\u093f\u092f\u094b\u0902 \u0914\u0930 \u0938\u092b\u0932\u0924\u093e\u0913\u0902 \u0938\u0947 \u092d\u0930 \u091c\u093e\u090f\u0964"
         ],
         "retry": [
-          "Every bond grows stronger with time.",
-          "Try again—the celebration awaits!",
-          "Every attempt brings you closer!",
-          "The Rakhi is waiting for you!",
-          "Don't give up, keep celebrating!",
-          "One more try!",
-          "You'll unlock it soon!",
-          "A joyful reward is just ahead!"
+          "\u0939\u0930 \u0915\u094b\u0936\u093f\u0936 \u0906\u092a\u0915\u094b \u091c\u0940\u0924 \u0915\u0947 \u0915\u0930\u0940\u092c \u0932\u093e\u0924\u0940 \u0939\u0948\u0964",
+          "\u092b\u093f\u0930 \u0938\u0947 \u092a\u094d\u0930\u092f\u093e\u0938 \u0915\u0930\u0947\u0902!",
+          "\u0930\u093e\u0916\u0940 \u0906\u092a\u0915\u093e \u0907\u0902\u0924\u091c\u093c\u093e\u0930 \u0915\u0930 \u0930\u0939\u0940 \u0939\u0948\u0964",
+          "\u0939\u093e\u0930 \u092e\u0924 \u092e\u093e\u0928\u093f\u090f!",
+          "\u092c\u0938 \u090f\u0915 \u0914\u0930 \u0915\u094b\u0936\u093f\u0936!",
+          "\u0906\u092a \u092f\u0939 \u0915\u0930 \u0938\u0915\u0924\u0947 \u0939\u0948\u0902!",
+          "\u091c\u0940\u0924 \u092c\u0939\u0941\u0924 \u0915\u0930\u0940\u092c \u0939\u0948!",
+          "\u0916\u0941\u0936\u093f\u092f\u093e\u0901 \u0906\u092a\u0915\u093e \u0907\u0902\u0924\u091c\u093c\u093e\u0930 \u0915\u0930 \u0930\u0939\u0940 \u0939\u0948\u0902!"
         ]
       }
     },
@@ -214,7 +208,7 @@
       "enabled": true,
       "type": "festival",
       "priority": 100,
-      "start": "2026-07-01T12:00:00",
+      "start": "2026-09-01T12:00:00",
       "end": "2026-11-30T11:59:59",
       "assets": {
         "theme": "diwali",
@@ -228,7 +222,7 @@
         },
         "collectible": {
           "enabled": true,
-          "icon": "🪔",
+          "icon": "\ud83e\ude94",
           "maxPerLevel": 2
         }
       },
@@ -238,7 +232,7 @@
         "dailyRewardBonus": 500
       },
       "banner": {
-        "title": "🪔 Diwali Festival",
+        "title": "\ud83e\ude94 Diwali Festival",
         "subtitle": "Play now and earn 2x Coins!",
         "button": "Play Event"
       },
@@ -253,21 +247,195 @@
         "offerId": "diwali_pack"
       }
     },
-    "christmas2026": {
-      "enabled": false,
+    "shravan2026": {
+      "enabled": true,
       "type": "festival",
-      "priority": 100,
+      "priority": 110,
+      "start": "2026-08-01T00:00:00",
+      "end": "2026-08-14T23:59:59",
       "assets": {
-        "theme": "christmas",
-        "levelPack": "christmas"
-      }
-    },
-    "weekend_bonus": {
-      "enabled": false,
-      "type": "weekend",
-      "priority": 50,
+        "theme": "shravan",
+        "themeData": {
+          "id": "shravan",
+          "name": "Shravan Special",
+          "icon": "\ud83d\udd49",
+          "unlockType": "event",
+          "unlockValue": 0,
+          "unlockHint": "Event Exclusive",
+          "appBg": "repeating-linear-gradient(45deg, rgba(34,197,94,0.03) 0px, rgba(34,197,94,0.03) 2px, transparent 2px, transparent 12px), repeating-linear-gradient(-45deg, rgba(234,88,12,0.03) 0px, rgba(234,88,12,0.03) 2px, transparent 2px, transparent 12px), radial-gradient(circle at top center, #064e3b 0%, #022c22 100%)",
+          "boardBg": "linear-gradient(rgba(2, 44, 34, 0.85), rgba(2, 44, 34, 0.85)), url('./events/shravan2026/bg.png') center / cover no-repeat",
+          "boardBorder": "rgba(34, 197, 94, 0.9)",
+          "boardGlow": "0 0 40px rgba(34, 197, 94, 0.5), inset 0 0 15px rgba(34, 197, 94, 0.2)",
+          "dotColor": "rgba(34, 197, 94, 0.25)",
+          "badgeBg": "rgba(234, 88, 12, 0.4)",
+          "badgeBorder": "rgba(34, 197, 94, 0.6)",
+          "badgeText": "#fef3c7",
+          "accentColor": "#22c55e",
+          "accentGradient": "linear-gradient(135deg, #22c55e 0%, #15803d 100%)",
+          "accentShadow": "0 4px 14px rgba(34, 197, 94, 0.5)",
+          "arrowColors": [
+            "#fbbf24",
+            "#f87171",
+            "#34d399",
+            "#c084fc",
+            "#60a5fa",
+            "#f472b6"
+          ],
+          "sounds": {
+            "click": {
+              "type": "sine",
+              "startFreq": 600,
+              "endFreq": 400,
+              "duration": 0.05,
+              "gain": 0.1
+            },
+            "move": {
+              "type": "triangle",
+              "startFreq": 400,
+              "endFreq": 900,
+              "duration": 0.15,
+              "gain": 0.12
+            },
+            "die": {
+              "type": "sawtooth",
+              "startFreq": 300,
+              "endFreq": 50,
+              "duration": 0.3,
+              "gain": 0.15
+            }
+          }
+        },
+        "levelPack": "shravan",
+        "musicUrl": "",
+        "arrowSoundUrl": "",
+        "winMusicUrl": "",
+        "winTitle": "Shravan Special!",
+        "particleType": "flower_petals",
+        "cssVars": {
+          "--bg-dark": "#2a0845",
+          "--grid-line": "rgba(212, 175, 55, 0.2)",
+          "--cell-bg": "rgba(212, 175, 55, 0.05)"
+        },
+        "collectible": {
+          "enabled": true,
+          "icon": "\ud83d\udd49",
+          "maxPerLevel": 3
+        }
+      },
+      "grandRewards": [
+        {
+          "icon": "\ud83e\ude94",
+          "amount": "x100"
+        },
+        {
+          "icon": "\ud83e\ude99",
+          "amount": "x200"
+        },
+        {
+          "icon": "\ud83c\udf81",
+          "amount": "x1"
+        },
+        {
+          "icon": "\u2764\ufe0f\u221e",
+          "amount": "30m"
+        },
+        {
+          "icon": "\ud83d\udca1",
+          "amount": "x2"
+        }
+      ],
       "economy": {
-        "coinMultiplier": 2
+        "coinMultiplier": 3,
+        "eventCurrency": "om",
+        "dailyRewardBonus": 1000
+      },
+      "banner": {
+        "title": "🕉️ श्रावण महोत्सव",
+        "subtitle": "महादेव की भक्ति का पावन पर्व",
+        "button": "Play Event",
+        "bgImage": "radial-gradient(circle at center, rgba(34,197,94,0.2) 0%, transparent 70%), linear-gradient(135deg, rgba(6,78,59,0.95), rgba(2,44,34,0.95))",
+        "borderColor": "rgba(34, 197, 94, 0.9)"
+      },
+      "popup": {
+        "enabled": true,
+        "title": "Welcome to Shravan Special!",
+        "description": "Complete all 10 Shravan Special levels to earn holy rewards!",
+        "image": "popup_shravan"
+      },
+      "shop": {
+        "specialOffer": true,
+        "offerId": "rakhi_pack"
+      },
+      "motivationMessages": {
+        "20": [
+          "🕉️ हर हर महादेव!",
+          "🙏 भोलेनाथ की कृपा आप पर बनी रहे।",
+          "🌿 सावन का शुभ आरंभ!",
+          "💧 आस्था की राह पर आगे बढ़ते रहें।"
+        ],
+        "40": [
+          "🔱 महादेव आपके साथ हैं।",
+          "🪔 हर कदम शिव कृपा की ओर।",
+          "🌙 आपकी भक्ति और भी प्रबल हो।",
+          "📿 श्रद्धा ही सबसे बड़ी शक्ति है।"
+        ],
+        "60": [
+          "✨ भोलेनाथ की कृपा से सफलता निकट है।",
+          "🙏 आपका विश्वास ही आपकी ताकत है।",
+          "🌿 सावन की पावन ऊर्जा आपके साथ है।",
+          "🔱 बस कुछ ही कदम और!"
+        ],
+        "80": [
+          "🕉️ महादेव का आशीर्वाद आपके साथ है।",
+          "🌙 विजय अब बहुत करीब है।",
+          "💙 आपकी भक्ति रंग ला रही है।",
+          "🪔 अंतिम प्रयास, सफलता निश्चित है!"
+        ],
+        "rare": [
+          "🚩 बोलो हर हर महादेव!",
+          "🔱 आपकी हर चाल शानदार है!",
+          "🕉️ शिव शक्ति आपका मार्ग प्रशस्त करे।",
+          "📿 आस्था कभी व्यर्थ नहीं जाती।",
+          "🌿 सावन की शुभकामनाएँ!",
+          "🙏 भोलेनाथ आपकी सभी मनोकामनाएँ पूर्ण करें।",
+          "💧 गंगा जल जैसी पवित्र सोच रखें।",
+          "🌙 अद्भुत! आप शानदार खेल रहे हैं।",
+          "✨ आपकी एकाग्रता कमाल की है।",
+          "🪔 शिव कृपा से विजय आपकी होगी।",
+          "🚩 जय भोलेनाथ!",
+          "🔱 कमाल की रणनीति!",
+          "🌿 हर कदम सफलता की ओर।",
+          "🕉️ आपका धैर्य ही आपकी शक्ति है।",
+          "💙 आप शानदार प्रदर्शन कर रहे हैं!"
+        ],
+        "flawless": [
+          "🕉️ हर हर महादेव!",
+          "🔱 अद्भुत प्रदर्शन!",
+          "🌟 शिव कृपा प्राप्त हुई!",
+          "🏆 भोलेनाथ के सच्चे भक्त!",
+          "✨ दिव्य विजय!",
+          "💙 लाजवाब!"
+        ],
+        "win": [
+          "🕉️ हर हर महादेव!",
+          "🙏 भोलेनाथ का आशीर्वाद प्राप्त हुआ।",
+          "🌿 सावन की हार्दिक शुभकामनाएँ!",
+          "🔱 आपकी श्रद्धा सफल हुई।",
+          "🪔 महादेव की कृपा सदैव बनी रहे।",
+          "💧 आपका जीवन सुख, शांति और समृद्धि से भर जाए।",
+          "🌙 ॐ नमः शिवाय!",
+          "✨ जय शिव शंकर!"
+        ],
+        "retry": [
+          "🙏 भोलेनाथ पर विश्वास रखें।",
+          "🔱 फिर से प्रयास करें!",
+          "🌿 सफलता आपका इंतज़ार कर रही है।",
+          "💙 धैर्य रखें, जीत अवश्य मिलेगी।",
+          "🕉️ ॐ नमः शिवाय!",
+          "🪔 हर प्रयास आपको मंज़िल के करीब लाता है।",
+          "📿 विश्वास बनाए रखें।",
+          "✨ अगली बार सफलता निश्चित है!"
+        ]
       }
     }
   }
