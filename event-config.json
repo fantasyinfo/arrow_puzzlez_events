@@ -11,8 +11,176 @@
     "shop": true,
     "notifications": true
   },
-  "currentEvent": "shravan2026",
+  "currentEvent": "independence2026",
   "events": {
+    "independence2026": {
+      "enabled": true,
+      "type": "festival",
+      "priority": 120,
+      "start": "2026-08-12T00:00:00",
+      "end": "2026-08-15T23:59:59",
+      "assets": {
+        "theme": "independence",
+        "themeData": {
+          "id": "independence",
+          "name": "Independence Day",
+          "icon": "🇮🇳",
+          "unlockType": "event",
+          "unlockValue": 0,
+          "unlockHint": "Event Exclusive",
+          "appBg": "linear-gradient(135deg, rgba(255,153,51,0.1), rgba(255,255,255,0.1), rgba(19,136,8,0.1)), radial-gradient(circle at top center, #1e1e1e 0%, #000000 100%)",
+          "boardBg": "linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85))",
+          "boardBorder": "rgba(255, 153, 51, 0.9)",
+          "boardGlow": "0 0 40px rgba(255, 153, 51, 0.5), inset 0 0 15px rgba(19, 136, 8, 0.2)",
+          "dotColor": "rgba(255, 255, 255, 0.25)",
+          "badgeBg": "rgba(19, 136, 8, 0.4)",
+          "badgeBorder": "rgba(255, 153, 51, 0.6)",
+          "badgeText": "#ffffff",
+          "accentColor": "#ff9933",
+          "accentGradient": "linear-gradient(135deg, #ff9933 0%, #138808 100%)",
+          "accentShadow": "0 4px 14px rgba(255, 153, 51, 0.5)",
+          "arrowColors": [
+            "#ff9933",
+            "#ffffff",
+            "#138808",
+            "#000080"
+          ],
+          "sounds": {
+            "click": {
+              "type": "sine",
+              "startFreq": 600,
+              "endFreq": 400,
+              "duration": 0.05,
+              "gain": 0.1
+            },
+            "move": {
+              "type": "triangle",
+              "startFreq": 400,
+              "endFreq": 900,
+              "duration": 0.15,
+              "gain": 0.12
+            },
+            "die": {
+              "type": "sawtooth",
+              "startFreq": 300,
+              "endFreq": 50,
+              "duration": 0.3,
+              "gain": 0.15
+            }
+          }
+        },
+        "levelPack": "independence",
+        "musicUrl": "",
+        "arrowSoundUrl": "",
+        "winMusicUrl": "",
+        "winTitle": "Happy Independence Day!",
+        "particleType": "fireworks",
+        "cssVars": {
+          "--bg-dark": "#1a1a1a",
+          "--grid-line": "rgba(255, 153, 51, 0.2)",
+          "--cell-bg": "rgba(255, 153, 51, 0.05)"
+        },
+        "collectible": {
+          "enabled": true,
+          "icon": "🇮🇳",
+          "maxPerLevel": 3
+        }
+      },
+      "grandRewards": [
+        {
+          "icon": "🇮🇳",
+          "amount": "x100"
+        },
+        {
+          "icon": "🔵",
+          "amount": "x200"
+        },
+        {
+          "icon": "🎁",
+          "amount": "x1"
+        },
+        {
+          "icon": "❤️∞",
+          "amount": "30m"
+        },
+        {
+          "icon": "💡",
+          "amount": "x2"
+        }
+      ],
+      "economy": {
+        "coinMultiplier": 3,
+        "eventCurrency": "flag",
+        "dailyRewardBonus": 1000
+      },
+      "banner": {
+        "title": "🇮🇳 Independence Event",
+        "subtitle": "Celebrate Freedom!",
+        "button": "Play Event",
+        "bgImage": "radial-gradient(circle at center, rgba(255,153,51,0.2) 0%, transparent 70%), linear-gradient(135deg, rgba(255,153,51,0.8), rgba(19,136,8,0.8))",
+        "borderColor": "rgba(255, 255, 255, 0.9)"
+      },
+      "popup": {
+        "enabled": true,
+        "title": "Happy Independence Day!",
+        "description": "Complete all 20 levels to earn special rewards!",
+        "image": "popup_independence"
+      },
+      "shop": {
+        "specialOffer": true,
+        "offerId": "independence_pack"
+      },
+      "motivationMessages": {
+        "20": [
+          "🇮🇳 Jai Hind!",
+          "Vande Mataram!",
+          "Proud to be Indian!",
+          "Freedom!"
+        ],
+        "40": [
+          "Keep going!",
+          "Great job!",
+          "Patriotic spirit!",
+          "You're doing amazing!"
+        ],
+        "60": [
+          "Almost there!",
+          "Victory is near!",
+          "India is proud!",
+          "Fantastic!"
+        ],
+        "80": [
+          "Last stretch!",
+          "You can do it!",
+          "One more push!",
+          "Incredible!"
+        ],
+        "rare": [
+          "Wow!",
+          "Incredible move!",
+          "A salute to you!",
+          "Patriotic power!"
+        ],
+        "flawless": [
+          "Flawless Victory!",
+          "Perfect!",
+          "Unstoppable!",
+          "Amazing strategy!"
+        ],
+        "win": [
+          "You did it!",
+          "Happy Independence Day!",
+          "Great win!",
+          "Freedom achieved!"
+        ],
+        "retry": [
+          "Try again!",
+          "Never give up!",
+          "You've got this!",
+          "One more time!"
+        ]
+      }
+    },
     "rakshabandhan2026": {
       "enabled": true,
       "type": "festival",
