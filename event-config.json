@@ -14,7 +14,7 @@
   "currentEvent": "independence2026",
   "events": {
     "independence2026": {
-      "enabled": false,
+      "enabled": true,
       "type": "festival",
       "priority": 120,
       "start": "2026-08-12T00:00:00",
